@@ -59,3 +59,23 @@ coverage/
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# ----- fichiers de travail locaux
+$null
+.~lock.*#
+gitignore.txt
+*.gz
+*.zip
+*.7z
+
+# ----- collecteurs et leurs sorties
+# Sur un depot PUBLIC, ces scripts sont lisibles par tout le monde,
+# y compris par les enseignes qu'ils visent.
+kaufland_*.py
+kaufland_*/
+*_scraper.py
+off_catalogue.py
+off_images.py
+rewe_*.py
+lidl_*.py
+edeka_*.py
