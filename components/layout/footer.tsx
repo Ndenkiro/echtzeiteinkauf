@@ -60,6 +60,22 @@ export function Footer() {
           ))}
         </div>
 
+        {/* Herkunft der Produktdaten. Open Food Facts stellt die Daten unter
+            ODbL und die Fotos unter CC-BY-SA bereit; beide Lizenzen verlangen
+            die Nennung der Quelle an der Stelle, an der die Inhalte erscheinen. */}
+        <div className="border-t border-white/10 pt-6 pb-4 text-white/30 text-xs leading-relaxed">
+          Produktdaten und Produktfotos stammen teilweise von{' '}
+          <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer"
+             className="underline hover:text-white/60 transition-colors">Open Food Facts</a>
+          {' '}— Daten unter{' '}
+          <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer"
+             className="underline hover:text-white/60 transition-colors">ODbL&nbsp;1.0</a>,
+          {' '}Fotos unter{' '}
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer"
+             className="underline hover:text-white/60 transition-colors">CC&nbsp;BY-SA&nbsp;4.0</a>.
+          {' '}Preise sind Richtwerte; maßgeblich ist der Preis an der Kasse.
+        </div>
+
         <div className="border-t border-white/10 pt-6 flex flex-wrap items-center justify-between gap-4">
           <div className="text-white/30 text-xs">© 2026 Echtzeiteinkauf. Alle Rechte vorbehalten.</div>
           <div className="flex gap-2">
